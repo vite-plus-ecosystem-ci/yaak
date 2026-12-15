@@ -1,5 +1,5 @@
 import type { ModelVersionReason } from "@yaakapp-internal/models";
-import { afterEach, beforeEach, describe, expect, test, vi } from "vitest";
+import { afterEach, beforeEach, describe, expect, test, vi } from "vite-plus/test";
 import { EditSessionTracker } from "./editSessionTracker";
 
 type Capture = [requestId: string, reason: ModelVersionReason];

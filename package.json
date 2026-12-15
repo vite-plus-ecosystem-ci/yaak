@@ -140,16 +140,15 @@
     "tailwindcss": "^4.3.2",
     "tar": "^8.0.2",
     "typescript": "^5.8.3",
-    "vite": "npm:@voidzero-dev/vite-plus-core@^1.6.0",
-    "vite-plus": "^1.6.0",
-    "vitest": "^4.1.12",
+    "vite": "npm:@voidzero-dev/vite-plus-core@0.0.0-commit.4593ae4099ec3a3aa0f39a8dfe61b0aac0322f91",
+    "vite-plus": "0.0.0-commit.4593ae4099ec3a3aa0f39a8dfe61b0aac0322f91",
     "yauzl": "^3.4.0"
   },
   "overrides": {
     "@vitest/mocker": "^4.1.12",
     "js-yaml": "^4.3.1",
     "underscore": "^1.13.8",
-    "vite": "npm:@voidzero-dev/vite-plus-core@^1.6.0"
+    "vite": "npm:@voidzero-dev/vite-plus-core@0.0.0-commit.4593ae4099ec3a3aa0f39a8dfe61b0aac0322f91"
   },
   "packageManager": "npm@11.11.1"
 }
