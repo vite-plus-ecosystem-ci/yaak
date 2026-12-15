@@ -595,14 +595,12 @@ function TreeInner<T extends { id: string }>(
       const index = hoveredIndex;
       const childIndex = hoveredChildIndex;
       const existing = store.get(hoveredParentFamily(treeId));
-      if (
-        !(
-          parentId === existing.parentId &&
-          parentDepth === existing.parentDepth &&
-          index === existing.index &&
-          childIndex === existing.childIndex
-        )
-      ) {
+      if (!(
+        parentId === existing.parentId &&
+        parentDepth === existing.parentDepth &&
+        index === existing.index &&
+        childIndex === existing.childIndex
+      )) {
         store.set(hoveredParentFamily(treeId), {
           parentId,
           parentDepth,
